@@ -2308,9 +2308,9 @@
    "dest": "TOOLS",
    "group": "EV & hybrid tools",
    "brand": "Würth",
-   "title": "VDE box wrench",
+   "title": "VDE 3/8\" socket wrench",
    "part": "071500308",
-   "detail": "8–14 mm",
+   "detail": "8, 10 and 12 mm · 1000 V AC / 1500 V DC",
    "mrp": null,
    "apps": ""
   },
@@ -2318,9 +2318,9 @@
    "dest": "TOOLS",
    "group": "EV & hybrid tools",
    "brand": "Würth",
-   "title": "VDE 3/8\" socket wrench, hexagon",
+   "title": "VDE box wrench",
    "part": "715002308",
-   "detail": "8–14 mm",
+   "detail": "8–14 mm · 1000 V AC / 1500 V DC",
    "mrp": null,
    "apps": ""
   },

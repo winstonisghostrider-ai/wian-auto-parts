@@ -60,7 +60,8 @@ window.WIAN_TOOLS = {
 "part": "5997800861090",
 "detail": "2.5 × 100 mm to 7.6 × 530 mm, natural and black",
 "mrp": null,
-"apps": ""
+"apps": "",
+"img": "/assets/products/wurth/5997800861090.webp"
 },
 {
 "group": "Electrical",
@@ -109,7 +110,8 @@ window.WIAN_TOOLS = {
 "part": "05555100",
 "detail": "0.2–6 mm²",
 "mrp": null,
-"apps": ""
+"apps": "",
+"img": "/assets/products/wurth/05555100.webp"
 },
 {
 "group": "Electrical",
@@ -118,7 +120,8 @@ window.WIAN_TOOLS = {
 "part": "05559230",
 "detail": "White / red / blue / yellow",
 "mrp": null,
-"apps": ""
+"apps": "",
+"img": "/assets/products/wurth/05559230.webp"
 },
 {
 "group": "Electrical",
@@ -217,7 +220,8 @@ window.WIAN_TOOLS = {
 "part": "089176412",
 "detail": "",
 "mrp": null,
-"apps": ""
+"apps": "",
+"img": "/assets/products/wurth/089176412.webp"
 },
 {
 "group": "AC service equipment",
@@ -316,7 +320,8 @@ window.WIAN_TOOLS = {
 "part": "0981700",
 "detail": "",
 "mrp": null,
-"apps": ""
+"apps": "",
+"img": "/assets/products/wurth/0981700.webp"
 },
 {
 "group": "Workshop consumables",
@@ -365,7 +370,8 @@ window.WIAN_TOOLS = {
 "part": "093836",
 "detail": "2.4–4.8 mm",
 "mrp": null,
-"apps": ""
+"apps": "",
+"img": "/assets/products/wurth/093836.webp"
 },
 {
 "group": "Hand tools",
@@ -682,7 +688,8 @@ window.WIAN_TOOLS = {
 "part": "06139255",
 "detail": "",
 "mrp": null,
-"apps": ""
+"apps": "",
+"img": "/assets/products/wurth/06139255.webp"
 },
 {
 "group": "Hand tools",
@@ -731,7 +738,8 @@ window.WIAN_TOOLS = {
 "part": "06139348",
 "detail": "",
 "mrp": null,
-"apps": ""
+"apps": "",
+"img": "/assets/products/wurth/06139348.webp"
 },
 {
 "group": "Hand tools",
@@ -800,7 +808,8 @@ window.WIAN_TOOLS = {
 "part": "07143453",
 "detail": "Also short (07143452) and long (07143454)",
 "mrp": null,
-"apps": ""
+"apps": "",
+"img": "/assets/products/wurth/07143453.webp"
 },
 {
 "group": "Hand tools",
@@ -809,7 +818,8 @@ window.WIAN_TOOLS = {
 "part": "07145830",
 "detail": "Also stepped lever (07145838), plastic trim wedge (07145832), universal hook (07145839)",
 "mrp": null,
-"apps": ""
+"apps": "",
+"img": "/assets/products/wurth/07145830.webp"
 },
 {
 "group": "Hand tools",
@@ -828,7 +838,8 @@ window.WIAN_TOOLS = {
 "part": "0712130201",
 "detail": "",
 "mrp": null,
-"apps": ""
+"apps": "",
+"img": "/assets/products/wurth/0712130201.webp"
 },
 {
 "group": "Hand tools",
@@ -837,7 +848,8 @@ window.WIAN_TOOLS = {
 "part": "0695559200",
 "detail": "Also 500 mm with plastic handle (07153580)",
 "mrp": null,
-"apps": ""
+"apps": "",
+"img": "/assets/products/wurth/0695559200.webp"
 },
 {
 "group": "Hand tools",
@@ -886,7 +898,8 @@ window.WIAN_TOOLS = {
 "part": "07120120",
 "detail": "Also lever ratchet (071201201)",
 "mrp": null,
-"apps": ""
+"apps": "",
+"img": "/assets/products/wurth/07120120.webp"
 },
 {
 "group": "Hand tools",
@@ -895,7 +908,8 @@ window.WIAN_TOOLS = {
 "part": "07120140",
 "detail": "Also lever ratchet (071201401)",
 "mrp": null,
-"apps": ""
+"apps": "",
+"img": "/assets/products/wurth/07120140.webp"
 },
 {
 "group": "Hand tools",
@@ -924,7 +938,8 @@ window.WIAN_TOOLS = {
 "part": "0714720020",
 "detail": "",
 "mrp": null,
-"apps": ""
+"apps": "",
+"img": "/assets/products/wurth/0714720020.webp"
 },
 {
 "group": "Hand tools",
@@ -1062,7 +1077,8 @@ window.WIAN_TOOLS = {
 "part": "071463320",
 "detail": "",
 "mrp": null,
-"apps": ""
+"apps": "",
+"img": "/assets/products/wurth/071463320.webp"
 },
 {
 "group": "Hand tools",
@@ -1141,25 +1157,28 @@ window.WIAN_TOOLS = {
 "part": "071500301",
 "detail": "",
 "mrp": null,
-"apps": ""
+"apps": "",
+"img": "/assets/products/wurth/071500301.webp"
+},
+{
+"group": "EV & hybrid tools",
+"brand": "Würth",
+"title": "VDE 3/8\" socket wrench",
+"part": "071500308",
+"detail": "8, 10 and 12 mm · 1000 V AC / 1500 V DC",
+"mrp": null,
+"apps": "",
+"img": "/assets/products/wurth/071500308.webp"
 },
 {
 "group": "EV & hybrid tools",
 "brand": "Würth",
 "title": "VDE box wrench",
-"part": "071500308",
-"detail": "8–14 mm",
-"mrp": null,
-"apps": ""
-},
-{
-"group": "EV & hybrid tools",
-"brand": "Würth",
-"title": "VDE 3/8\" socket wrench, hexagon",
 "part": "715002308",
-"detail": "8–14 mm",
+"detail": "8–14 mm · 1000 V AC / 1500 V DC",
 "mrp": null,
-"apps": ""
+"apps": "",
+"img": "/assets/products/wurth/715002308.webp"
 },
 {
 "group": "EV & hybrid tools",
@@ -1498,7 +1517,8 @@ window.WIAN_TOOLS = {
 "part": "07153535",
 "detail": "",
 "mrp": null,
-"apps": ""
+"apps": "",
+"img": "/assets/products/wurth/07153535.webp"
 },
 {
 "group": "Workshop equipment",
@@ -1607,7 +1627,8 @@ window.WIAN_TOOLS = {
 "part": "06969241",
 "detail": "Flat adapter and SIG adapter",
 "mrp": null,
-"apps": ""
+"apps": "",
+"img": "/assets/products/wurth/06969241.webp"
 },
 {
 "group": "Body & paint tools",
@@ -1616,7 +1637,8 @@ window.WIAN_TOOLS = {
 "part": "0603300133",
 "detail": "",
 "mrp": null,
-"apps": ""
+"apps": "",
+"img": "/assets/products/wurth/0603300133.webp"
 },
 {
 "group": "Body & paint tools",
@@ -1754,7 +1776,8 @@ window.WIAN_TOOLS = {
 "part": "07146171",
 "detail": "",
 "mrp": null,
-"apps": ""
+"apps": "",
+"img": "/assets/products/wurth/07146171.webp"
 },
 {
 "group": "Body & paint tools",
@@ -1793,7 +1816,8 @@ window.WIAN_TOOLS = {
 "part": "071463410",
 "detail": "",
 "mrp": null,
-"apps": ""
+"apps": "",
+"img": "/assets/products/wurth/071463410.webp"
 },
 {
 "group": "Body & paint tools",
@@ -1842,7 +1866,8 @@ window.WIAN_TOOLS = {
 "part": "0710189080",
 "detail": "Also HSCO Longlife (0710140080)",
 "mrp": null,
-"apps": ""
+"apps": "",
+"img": "/assets/products/wurth/0710189080.webp"
 },
 {
 "group": "Body & paint tools",
@@ -1890,7 +1915,8 @@ window.WIAN_TOOLS = {
 "part": "069330",
 "detail": "",
 "mrp": null,
-"apps": ""
+"apps": "",
+"img": "/assets/products/wurth/069330.webp"
 },
 {
 "group": "Body & paint tools",
@@ -2166,7 +2192,8 @@ window.WIAN_TOOLS = {
 "part": "0891650",
 "detail": "",
 "mrp": null,
-"apps": ""
+"apps": "",
+"img": "/assets/products/wurth/0891650.webp"
 },
 {
 "group": "Workshop equipment",
@@ -2515,7 +2542,8 @@ window.WIAN_TOOLS = {
 "part": "0899110400",
 "detail": "",
 "mrp": null,
-"apps": ""
+"apps": "",
+"img": "/assets/products/wurth/0899110400.webp"
 },
 {
 "group": "Safety & PPE",

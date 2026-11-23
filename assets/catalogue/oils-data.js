@@ -1899,7 +1899,8 @@ window.WIAN_OILS = {
 "detail": "300 ml",
 "mrp": null,
 "apps": "",
-"segment": "Würth"
+"segment": "Würth",
+"img": "/assets/products/wurth/5861301300.webp"
 },
 {
 "group": "Additives",
@@ -1953,7 +1954,8 @@ window.WIAN_OILS = {
 "detail": "300 ml",
 "mrp": null,
 "apps": "",
-"segment": "Würth"
+"segment": "Würth",
+"img": "/assets/products/wurth/5861501300.webp"
 },
 {
 "group": "Grease & lubricants",

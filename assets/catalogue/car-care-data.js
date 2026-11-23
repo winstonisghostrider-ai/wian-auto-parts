@@ -378,7 +378,8 @@ window.WIAN_CARCARE = {
 "part": "0893450110",
 "detail": "195 ml",
 "mrp": null,
-"apps": ""
+"apps": "",
+"img": "/assets/products/wurth/0893450110.webp"
 },
 {
 "group": "Body Shop Consumables",
@@ -467,7 +468,8 @@ window.WIAN_CARCARE = {
 "part": "0891450101",
 "detail": "",
 "mrp": null,
-"apps": ""
+"apps": "",
+"img": "/assets/products/wurth/0891450101.webp"
 },
 {
 "group": "Body Shop Consumables",
@@ -476,7 +478,8 @@ window.WIAN_CARCARE = {
 "part": "0988019629990",
 "detail": "310 ml with primer and brush",
 "mrp": null,
-"apps": ""
+"apps": "",
+"img": "/assets/products/wurth/0988019629990.webp"
 },
 {
 "group": "Body Shop Consumables",
@@ -674,7 +677,8 @@ window.WIAN_CARCARE = {
 "part": "089002810",
 "detail": "15 ml",
 "mrp": null,
-"apps": ""
+"apps": "",
+"img": "/assets/products/wurth/089002810.webp"
 },
 {
 "group": "Body Shop Consumables",
@@ -989,7 +993,8 @@ window.WIAN_CARCARE = {
 "part": "089025",
 "detail": "500 ml · also 5 L (08902505)",
 "mrp": null,
-"apps": ""
+"apps": "",
+"img": "/assets/products/wurth/089025.webp"
 },
 {
 "group": "Cleaning, Dressing & Protection",
@@ -1084,7 +1089,8 @@ window.WIAN_CARCARE = {
 "part": "0893033",
 "detail": "500 ml · also 150 ml (0893033150)",
 "mrp": null,
-"apps": ""
+"apps": "",
+"img": "/assets/products/wurth/0893033.webp"
 },
 {
 "group": "Cleaning, Dressing & Protection",
@@ -1111,7 +1117,8 @@ window.WIAN_CARCARE = {
 "part": "5997782192090",
 "detail": "Dashboard, seats and plastic parts",
 "mrp": null,
-"apps": ""
+"apps": "",
+"img": "/assets/products/wurth/5997782192090.webp"
 },
 {
 "group": "Cleaning, Dressing & Protection",
@@ -1316,7 +1323,8 @@ window.WIAN_CARCARE = {
 "part": "08930126",
 "detail": "250 ml",
 "mrp": null,
-"apps": ""
+"apps": "",
+"img": "/assets/products/wurth/08930126.webp"
 },
 {
 "group": "Paint Care & Polishing",
