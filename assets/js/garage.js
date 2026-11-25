@@ -38,7 +38,7 @@
   var FUELS = ["Petrol", "Diesel", "CNG", "Petrol hybrid", "Electric"];
 
   function load() { try { var v = JSON.parse(localStorage.getItem(KEY) || "null"); return v && v.make ? v : null; } catch (e) { return null; } }
-  function save(v) { try { if (v) localStorage.setItem(KEY, JSON.stringify(v)); else localStorage.removeItem(KEY); } catch (e) {} }
+  function save(v) { try { if (v) localStorage.setItem(KEY, JSON.stringify(v)); else localStorage.removeItem(KEY); } catch (e) {} if (window.wianWishlist) window.wianWishlist.push(); }
   function label(c) { return c ? [c.make === "Other" ? "" : c.make, c.model, c.year, c.engine].filter(Boolean).join(" ") : ""; }
   function el(tag, attrs, html) { var e = document.createElement(tag); for (var k in attrs || {}) e.setAttribute(k, attrs[k]); if (html != null) e.innerHTML = html; return e; }
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
@@ -78,6 +78,7 @@
       ? '<span class="wg-muted">Your car:</span> <span class="wg-car">' + esc(label(c)) + '</span><button type="button" class="wg-btn ghost" data-wg="edit">Change</button><span class="wg-muted">We check every part fits it.</span>'
       : '<span class="wg-muted">Add your car once and every enquiry includes it, so we can check fitment straight away.</span><button type="button" class="wg-btn" data-wg="edit">Add my car</button>') + "</div>";
     renderFit();
+    if (window.wianWishlist) window.wianWishlist.renderLinks();
   }
 
   /* Catalogue shortcut */
@@ -150,5 +151,8 @@
   }
 
   renderBar(); prefillFinder();
-  window.wianMyCar = { get: load, open: openDlg };
+  window.wianMyCar = { get: load, open: openDlg, refresh: function () { renderBar(); prefillFinder(); } };
+
+  /* Wishlist hearts + account links (separate file, same origin) */
+  var wl = document.createElement("script"); wl.src = "/assets/js/wishlist.js?v=1"; wl.defer = true; document.head.appendChild(wl);
 })();

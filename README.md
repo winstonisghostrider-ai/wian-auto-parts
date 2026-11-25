@@ -50,3 +50,12 @@ The current official address is maintained in [BUSINESS_ADDRESS.md](BUSINESS_ADD
 3. Bump `track.js?v=` and deploy. Check in Google Ads > Conversions > (action) > "Tag diagnostics".
 
 Events: `whatsapp` (any wa.me link click), `call` (tel: link), `enquiry` (homepage enquiry/finder form), `home_service` (home-service booking form). No personal data is sent.
+
+## Customer accounts and wishlist
+
+- `assets/js/wishlist.js` (loaded by `garage.js` on every page) adds a ♥ to every product card (`.pcard`, `.product-card`). The list is kept in the browser (`localStorage`), so it works with accounts switched off.
+- `/account/` shows the wishlist, a "quote for all on WhatsApp" button, and sign-in.
+- Accounts use Firebase Authentication (Google + email/password) and Firestore, in WIAN's own Firebase project. They stay **off** until `assets/js/cloud-config.js` is filled in. Those web settings are public by design and are not secrets.
+- `firestore.rules` must be published in the Firebase console: each customer can read and write only `users/{their uid}`.
+- The Firebase code is self-hosted at `assets/js/vendor/wian-cloud.js` (built from `scripts/cloud/wian-cloud.src.js` with esbuild, `--format=iife --target=es2020 --minify --legal-comments=linked`). It is only downloaded on `/account/` or for signed-in customers, so normal pages stay light.
+- Content-Security-Policy: every page allows `connect-src` to identitytoolkit / securetoken / firestore.googleapis.com. `/account/` also allows `frame-src https://*.firebaseapp.com https://accounts.google.com` for Google sign-in.
